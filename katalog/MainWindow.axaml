@@ -5,5 +5,8 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="katalog.MainWindow"
         Title="katalog">
-    Welcome to Avalonia!
+    <StackPanel Margin="24" Spacing="12">
+        <Button Click="OnCountClick">Policz</Button>
+        <TextBlock Name="CountText" />
+    </StackPanel>
 </Window>
